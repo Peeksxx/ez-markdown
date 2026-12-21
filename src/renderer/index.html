@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' file: data: https: http:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>EZ-Markdown</title>
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-view="split">
+<header id="ez-header">
+<img id="ez-logo" src="logo.svg" alt="EZ-M" height="18">
+<span id="ez-file">Untitled</span>
+<span id="ez-dirty" title="Unsaved changes" hidden></span>
+<nav id="ez-actions">
+<button type="button" data-command="open" title="Open (Ctrl+O)">Open</button>
+<button type="button" data-command="save" title="Save (Ctrl+S)">Save</button>
+<span class="ez-sep"></span>
+<button type="button" data-command="view:editor" title="Editor (Ctrl+1)">Editor</button>
+<button type="button" data-command="view:split" title="Split (Ctrl+2)">Split</button>
+<button type="button" data-command="view:preview" title="Preview (Ctrl+3)">Preview</button>
+</nav>
+</header>
+<main id="ez-main">
+<div id="ez-editor"></div>
+<div id="ez-divider"></div>
+<div id="ez-preview" tabindex="-1"><article id="ez-content"></article></div>
+</main>
+<footer id="ez-status">
+<select id="ez-format" aria-label="Markdown flavor" title="Markdown flavor"></select>
+<span id="ez-words">0 words</span>
+</footer>
+</body>
+</html>

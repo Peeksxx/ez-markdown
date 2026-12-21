@@ -1,0 +1,25 @@
+EZ-Markdown License
+
+Copyright (c) 2026 Peeksxx. All rights reserved.
+
+The source code of EZ-Markdown is published so that people can read it and build it. It is not open source. This license explains what you may and may not do with EZ-Markdown, meaning its source code and any program built from it (together, the "Software").
+
+You may:
+
+1. Read and study the source code.
+2. Download the source code and build it, without changing it, on computers you own or control.
+3. Install and use the Software, including the official releases, for any purpose, including commercial purposes.
+
+You may not:
+
+1. Copy, publish, share or distribute the Software or any part of it, except for the copies needed to do what is allowed above.
+2. Change the Software or create new works based on it. Building the Software without changing it is not a change.
+3. Sell, rent, sublicense or transfer the Software or this license.
+
+Forking this repository on GitHub is allowed only as far as the GitHub Terms of Service require. A fork gives you no rights beyond the ones in this license.
+
+Parts of the Software that come from other projects remain under their own licenses. Nothing in this license limits fair use or any other right the law gives you.
+
+If you break these terms, your rights under this license end automatically.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
