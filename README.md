@@ -2,7 +2,7 @@
 
 A small markdown editor for Windows with a live split preview.
 
-![EZ-Markdown](build/icon.png)
+![EZ-Markdown](build/logo.svg)
 
 ## Features
 
